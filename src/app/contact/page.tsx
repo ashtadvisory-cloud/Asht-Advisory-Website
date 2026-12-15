@@ -1,0 +1,32 @@
+import { ContactForm } from "@/components/sections/contact/ContactForm";
+import { ContactInfoCard } from "@/components/sections/contact/ContactInfoCard";
+import { Container } from "@/components/ui/Container";
+import { FadeIn } from "@/components/ui/FadeIn";
+import { Section } from "@/components/ui/Section";
+import { SectionHeading } from "@/components/ui/SectionHeading";
+import { CONTACT_PAGE } from "@/constants/pages";
+import { ROUTES } from "@/constants/routes";
+import { PAGE_SEO } from "@/constants/seo";
+import { buildMetadata } from "@/lib/seo";
+
+export const metadata = buildMetadata({ ...PAGE_SEO.contact, path: ROUTES.CONTACT });
+
+export default function ContactPage() {
+  return (
+    <Section className="bg-contact-page">
+      <Container>
+        <div className="grid gap-10 lg:grid-cols-contact">
+          <FadeIn>
+            <ContactInfoCard />
+          </FadeIn>
+          <FadeIn delay={1} className="min-w-0">
+            <div className="h-full rounded-panel border border-line bg-white px-6 py-9 shadow-form md:px-12.5 md:py-14">
+              <SectionHeading {...CONTACT_PAGE.form} size="md" align="left" className="mb-7" />
+              <ContactForm />
+            </div>
+          </FadeIn>
+        </div>
+      </Container>
+    </Section>
+  );
+}
