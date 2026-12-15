@@ -6,8 +6,7 @@ export const SEO_CONFIG: SeoConfig = {
   baseUrl: "https://www.ashtadvisory.in",
   defaultTitle: `${SITE_CONFIG.name} | ${SITE_CONFIG.tagline}`,
   titleTemplate: `%s | ${SITE_CONFIG.name}`,
-  description:
-    "Asht Advisory in Indore helps Indian businesses with GST, income tax, company & LLP registration, trademark, MCA compliance and import-export certificates. Simple, timely and accurate.",
+  description: "Asht Advisory | Tax & Compliance for Indian Businesses",
   keywords: [
     "Chartered Accountants",
     "CA firm",
