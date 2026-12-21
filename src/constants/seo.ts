@@ -4,9 +4,10 @@ import { SITE_CONFIG } from "./site";
 
 export const SEO_CONFIG: SeoConfig = {
   baseUrl: "https://www.ashtadvisory.in",
-  defaultTitle: `${SITE_CONFIG.name} | ${SITE_CONFIG.tagline}`,
+  defaultTitle: `${SITE_CONFIG.name} | Tax & Compliance for Indian Businesses`,
   titleTemplate: `%s | ${SITE_CONFIG.name}`,
-  description: "Asht Advisory | Tax & Compliance for Indian Businesses",
+  description:
+    "Asht - Your Growth Partner helps businesses and professionals with income tax, GST, company incorporation, ROC compliance, trademarks and accounting.",
   keywords: [
     "Chartered Accountants",
     "CA firm",
