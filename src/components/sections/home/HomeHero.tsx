@@ -26,7 +26,7 @@ export function HomeHero() {
   );
 
   return (
-    <section className="flex hero-screen flex-col bg-linear-to-br from-blue-night via-blue-deep to-blue pt-4 pb-19 md:py-6">
+    <section className="flex hero-screen flex-col bg-linear-to-br from-blue-night via-blue-deep to-blue py-4 md:py-6">
       <Container className="flex flex-1 flex-col justify-center gap-6 lg:grid lg:grid-cols-hero lg:items-center lg:gap-16">
         <div className="text-center lg:text-left">
           <FadeIn>
@@ -47,14 +47,14 @@ export function HomeHero() {
             </p>
           </FadeIn>
           <FadeIn delay={1}>
-            <ul className="mx-auto mt-5 grid max-w-job grid-cols-2 gap-x-4 gap-y-2 text-left md:mt-8 md:gap-x-6 md:gap-y-4 lg:mx-0">
+            <ul className="mx-auto mt-5 grid max-w-job grid-cols-2 gap-2 text-left md:mt-8 md:gap-3 lg:mx-0">
               {heroServices.map((service) => (
                 <li key={service.slug}>
                   <Link
                     href={ROUTES.serviceDetail(service.slug)}
-                    className="flex items-center gap-2 text-[clamp(0.75rem,min(2.2svh,3.4vw),1rem)] leading-snug font-medium text-white transition-colors hover:text-accent md:gap-3"
+                    className="flex h-full items-center gap-2 rounded-full border border-accent bg-accent px-3 py-1.5 text-[clamp(0.75rem,min(2.2svh,3.4vw),1rem)] leading-snug font-medium text-heading transition hover:-translate-y-0.5 hover:border-accent-hover hover:bg-accent-hover active:translate-y-0 motion-reduce:transition-none md:gap-3 md:px-4 md:py-2.5"
                   >
-                    <CircleCheck className="size-5 shrink-0 text-accent" aria-hidden="true" />
+                    <CircleCheck className="size-5 shrink-0 text-heading" aria-hidden="true" />
                     {service.name}
                   </Link>
                 </li>
@@ -69,7 +69,7 @@ export function HomeHero() {
               href={primaryCta.href}
               variant="accent"
               withArrowCircle
-              className="max-md:gap-2.5 max-md:py-1 max-md:pr-1.5 max-md:pl-5 max-md:text-small"
+              className="bg-white hover:bg-bg-soft max-md:gap-2.5 max-md:py-1 max-md:pr-1.5 max-md:pl-5 max-md:text-small"
             >
               {primaryCta.label}
             </Button>
@@ -87,10 +87,10 @@ export function HomeHero() {
             </p>
           </FadeIn>
         </div>
-        {/* Takes the leftover height on tall phones/tablets; hidden where it would not fit. */}
+        {/* Takes the leftover height on tall tablets; hidden on phones and where it would not fit. */}
         <FadeIn
           delay={2}
-          className="relative mx-auto min-h-40 w-full max-w-job flex-1 pb-6 lg:h-[min(36rem,calc(100svh-var(--spacing-header)-4rem))] lg:max-w-none max-lg:[@media(height<53rem)]:hidden"
+          className="relative mx-auto min-h-40 w-full max-w-job flex-1 pb-6 lg:h-[min(36rem,calc(100svh-var(--spacing-header)-4rem))] lg:max-w-none max-lg:[@media(height<53rem)]:hidden [@media(width<43.75rem)]:hidden"
         >
           <span
             className="absolute top-6 right-0 bottom-0 left-6 rounded-hero bg-accent"

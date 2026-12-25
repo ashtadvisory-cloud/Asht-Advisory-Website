@@ -94,12 +94,12 @@
 }
 
 /*
- * Fills the screen below the header (plus the 1px header line).
+ * Tablet and up: fills the screen below the header (plus the 1px header line).
+ * Phones: ends with its content, so the next section shows right after it.
  * Spacing utilities inside shrink with the screen height, so short screens still fit.
  */
 @utility hero-screen {
   --spacing: min(0.25rem, 0.5svh);
-  min-height: calc(100svh - var(--spacing-header-sm) - 1px);
 
   @media (width >= 43.75rem) {
     min-height: calc(100svh - var(--spacing-header) - 1px);
